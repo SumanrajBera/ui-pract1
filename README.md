@@ -1,0 +1,5 @@
+# UI practice: Signup Form Micro-Component: Hierarchy, Spacing & Interaction
+- Designed a single signup form component to focus on clarity and usability.
+- Practiced low-fidelity → grayscale → color workflow for layout and hierarchy.
+- Button designed to fill with color as fields are completed, giving user feedback.
+- Design link: https://www.figma.com/design/XeJGIfYikZ7ozUAivwPja9/instaProj?node-id=6-111&t=e6m2yLvZtRX4Mhuq-1
