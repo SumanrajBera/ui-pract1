@@ -9,3 +9,6 @@
 
 ## Hierarchy practice
 ![hierarchy](./assets/Hoerarchy%20practice.png)
+
+## Font and Typeface practice
+![font_typeface](./assets/Type%20personality.png)
